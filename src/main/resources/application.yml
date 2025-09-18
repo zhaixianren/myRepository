@@ -1,0 +1,21 @@
+spring:
+  #spring的配置信息
+  application:
+    name: springboot-mybatis-crud
+  datasource:
+    url: jdbc:mysql://localhost:3306/xianrencast
+    username: root
+    password: 20040612ccAA
+
+mybatis:
+  #mybatis配置信息
+  configuration:
+    log:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+
+#开启事务管理日志
+logging:
+  level:
+    org.springframework.jdbc.support.JdbcTransactionManager: debug
+
